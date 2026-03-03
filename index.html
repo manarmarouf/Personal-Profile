@@ -1,119 +1,157 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>My Simple Homepage</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Manar Marouf | EdTech AI Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#">Manar Marouf</a>
+      <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
       <div class="container">
-        <a class="brand" href="#">Your Name</a>
-        <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="hamburger"></span>
-        </button>
-        <nav id="primary-navigation" class="site-nav" aria-label="Primary navigation">
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#contact">Contact</a>
-          <a href="#social">Social</a>
-        </nav>
+        <h1>Hello — I'm Manar Marouf</h1>
+        <p class="lead">Building the future of learning with AI and inclusive web experiences. As a software engineer
+          and educator, I create tools that empower users to grow.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#about">Learn more</a>
+          <a class="btn btn-secondary" href="#contact">Get in touch</a>
+        </div>
       </div>
-    </header>
+    </section>
 
-    <main>
-      <section class="hero">
-        <div class="container">
-          <h1>Hello — I'm Your Name</h1>
-          <p class="lead">I build web experiences. Replace this text with a short bio or tagline that summarizes who you are and what you do.</p>
-          <p><a class="btn" href="#about">Learn more</a></p>
+    <section id="about" class="about container">
+      <h2>About</h2>
+      <p>Hi — I'm <strong>Manar Marouf</strong>. I'm a software engineer and Pursuit Fellow with a deep passion for
+        <strong>EdTech and AI</strong>. I specialize in building accessible, performant, and beautiful web applications
+        that solve educational challenges. My mixed background in technology and education allows me to bridge the gap
+        between technical complexity and user-centric learning experiences.
+      </p>
+    </section>
+
+    <section id="expertise" class="services container">
+      <h2>AI & EdTech Expertise</h2>
+      <p class="muted">Where Tech Meets Learning</p>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>Intelligent Learning Tools</h3>
+          <p>Developing AI-driven platforms for personalized learning and adaptive educational content.</p>
+        </article>
+        <article class="service-card">
+          <h3>Full-Stack Web Dev</h3>
+          <p>Building responsive, accessible, and performant web apps using modern frameworks.</p>
+        </article>
+        <article class="service-card">
+          <h3>Inclusive UI / UX</h3>
+          <p>Designing user-centered interfaces that prioritize accessibility and pedagogical impact.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="container">
+      <h2>Featured Projects</h2>
+      <p class="muted">Innovation in Action</p>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>AI Tutor Assistant</h3>
+          <p>A smart tutoring tool that uses NLP to provide instant feedback to students on their writing assignments.
+          </p>
+          <a href="https://github.com/manar1725" class="brand" style="font-size: 0.9rem; color: var(--accent);">View
+            Code →</a>
+        </article>
+        <article class="service-card">
+          <h3>Adaptive Learning Dashboard</h3>
+          <p>A data-driven dashboard for educators to track student progress and identify learning gaps in real-time.
+          </p>
+          <a href="https://github.com/manar1725" class="brand" style="font-size: 0.9rem; color: var(--accent);">View
+            Code →</a>
+        </article>
+        <article class="service-card">
+          <h3>Inclusive Ed-Platform</h3>
+          <p>A highly accessible learning management system designed for students with diverse learning needs.</p>
+          <a href="https://github.com/manar1725" class="brand" style="font-size: 0.9rem; color: var(--accent);">View
+            Code →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <p class="muted">Get in touch</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:manar.marouf@pursuit.org">manar.marouf@pursuit.org</a></li>
+            <li>Location: New York City</li>
+          </ul>
         </div>
-      </section>
 
-      <section id="about" class="about container">
-        <h2>About</h2>
-        <p>Hi — I'm <strong>Your Name</strong>. I'm a web developer / designer (replace with your role). I specialize in building accessible, performant, and beautiful web applications. This area is a short introduction where you can link to your CV, portfolio, or blog.</p>
-      </section>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your name" />
 
-      <section id="services" class="services container">
-        <h2>Services</h2>
-        <p class="muted">What I offer</p>
-        <div class="services-grid">
-          <article class="service-card">
-            <h3>Web Development</h3>
-            <p>Building responsive, accessible websites and single-page applications.</p>
-          </article>
-          <article class="service-card">
-            <h3>UI / UX Design</h3>
-            <p>Designing user-centered interfaces and interaction flows.</p>
-          </article>
-          <article class="service-card">
-            <h3>Consulting</h3>
-            <p>Architecture reviews, performance optimizations, and accessibility audits.</p>
-          </article>
-        </div>
-      </section>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
 
-      <section id="contact" class="contact container">
-        <h2>Contact</h2>
-        <p class="muted">Get in touch</p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Say hello..."></textarea>
 
-        <div class="contact-grid">
-          <div class="contact-info">
-            <ul class="contact-list">
-              <li>Email: <a href="mailto:hello@example.com">hello@example.com</a></li>
-              <li>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></li>
-              <li>Location: Your City, Country</li>
-            </ul>
+          <div class="form-actions">
+            <button type="submit" class="btn">Send message</button>
+            <span id="form-status" role="status" aria-live="polite"></span>
           </div>
-
-          <form id="contact-form" class="contact-form" novalidate>
-            <label for="name">Name</label>
-            <input id="name" name="name" type="text" required placeholder="Your name" />
-
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" required placeholder="you@example.com" />
-
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required placeholder="Say hello..."></textarea>
-
-            <div class="form-actions">
-              <button type="submit" class="btn">Send message</button>
-              <span id="form-status" role="status" aria-live="polite"></span>
-            </div>
-            <!-- To wire this form to a service: set the form's action to your Formspree/Netlify endpoint and remove the JS prevention if desired -->
-          </form>
-        </div>
-      </section>
-
-      <section id="social" class="social container">
-        <h2>Social</h2>
-        <p class="muted">Find me on</p>
-        <div class="social-links">
-          <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <img src="assets/icons/github.svg" alt="GitHub" width="20" height="20" />
-          </a>
-          <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <img src="assets/icons/linkedin.svg" alt="LinkedIn" width="20" height="20" />
-          </a>
-          <a href="https://twitter.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
-            <img src="assets/icons/twitter.svg" alt="Twitter" width="20" height="20" />
-          </a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container">
-        <p>&copy; <span id="year"></span> MySite — All rights reserved.</p>
+          <!-- To wire this form to a service: set the form's action to your Formspree/Netlify endpoint and remove the JS prevention if desired -->
+        </form>
       </div>
-    </footer>
+    </section>
 
-    <script>
-      // Set current year in footer
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
-    <script src="script.js" defer></script>
-  </body>
+    <section id="social" class="social container">
+      <h2>Social</h2>
+      <p class="muted">Find me on</p>
+      <div class="social-links">
+        <a href="https://github.com/manar1725" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <img src="assets/icons/github.svg" alt="GitHub" width="20" height="20" />
+        </a>
+        <a href="https://linkedin.com/in/manar-marouf" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <img src="assets/icons/linkedin.svg" alt="LinkedIn" width="20" height="20" />
+        </a>
+        <a href="https://twitter.com/manarmarouf" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+          <img src="assets/icons/twitter.svg" alt="Twitter" width="20" height="20" />
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Manar Marouf — Crafted with Passion.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js" defer></script>
+</body>
+
 </html>
